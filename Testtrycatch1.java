@@ -6,7 +6,7 @@ public class Testtrycatch1{
          System.out.println(a);
       }catch(ArithmeticException e){
          System.out.println("Exception handled"+ e);
-      }
+      }                    
       System.out.println("rest of the code...");
    } } 
        
